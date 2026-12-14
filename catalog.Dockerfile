@@ -1,5 +1,5 @@
 ARG OPM_IMAGE=quay.io/operator-framework/opm:latest
-ARG ASSEMBLY_IMAGE=registry.access.redhat.com/ubi9/ubi-minimal:latest@sha256:ecb40c7bdfa5b0bb71e978c98c7cf56ce38edf1f8fb3561078acbc4b13698c07
+ARG ASSEMBLY_IMAGE=registry.access.redhat.com/ubi9/ubi-minimal:latest@sha256:969c614c9128a36df6652a1b2a4e8cd20f3bb8ee0e95b4a2942389d374e82d74
 
 # Assemble the selected catalog using its explicit channels and shared bundles.
 FROM ${ASSEMBLY_IMAGE} AS assembly
